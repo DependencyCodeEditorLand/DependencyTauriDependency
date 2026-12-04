@@ -1,0 +1,32 @@
+#!/bin/sh
+# pre-commit: record submodule pointer movement in the parent commit while
+# `.gitmodules` keeps `ignore = all`.
+#
+# `ignore = all` is deliberate here: it keeps submodules out of `git status`
+# and out of `git add .`, so a pointer only moves when you move it. This hook
+# puts the resulting gitlink update into the commit without removing the marker.
+#
+# `git add -f` is the documented escape from the ignore rule.
+# `env -u GIT_DIR ...` is required: git exports GIT_DIR for hooks, and without
+# clearing it every `git -C <submodule>` call resolves to the PARENT repo.
+#
+# Bypass for one commit:  SKIP_SUBMODULE_SYNC=1 git commit ...
+
+[ -f .gitmodules ] || exit 0
+[ "${SKIP_SUBMODULE_SYNC:-0}" = "1" ] && exit 0
+
+paths=$(git config -f .gitmodules --get-regexp '^submodule\..*\.path$' | awk '{print $2}')
+
+for path in $paths; do
+	[ -e "$path/.git" ] || continue
+	idx=$(git ls-files -s -- "$path" | awk '{print $2}')
+	head=$(env -u GIT_DIR -u GIT_WORK_TREE -u GIT_INDEX_FILE \
+		git -C "$path" rev-parse --verify HEAD 2>/dev/null) || continue
+	[ -n "$idx" ] || continue
+	[ "$head" = "$idx" ] && continue
+	git add -f -- "$path" || exit 1
+	printf 'pre-commit: staged %s %s -> %s\n' \
+		"$path" "$(printf %.8s "$idx")" "$(printf %.8s "$head")"
+done
+
+exit 0
