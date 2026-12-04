@@ -1,4 +1,3 @@
-
 ## Funding & Acknowledgements&#x2001;🙏🏻
 
 **Land**&#x2001;🏞️ is proud to be an open-source endeavor. Our journey is
