@@ -1,29 +1,29 @@
 [submodule "Muda"]
-path = Muda
-url = ssh://git@github.com/DependencyCodeEditorLand/Muda.git
-ignore = all
+	path = Muda
+	url = ssh://git@github.com/DependencyCodeEditorLand/Muda.git
+	ignore = all
 
 [submodule "PluginsWorkspace"]
-path = PluginsWorkspace
-url = ssh://git@github.com/DependencyCodeEditorLand/PluginsWorkSpace.git
-ignore = all
+	path = PluginsWorkspace
+	url = ssh://git@github.com/DependencyCodeEditorLand/PluginsWorkSpace.git
+	ignore = all
 
 [submodule "Tao"]
-path = Tao
-url = ssh://git@github.com/DependencyCodeEditorLand/Tao.git
-ignore = all
+	path = Tao
+	url = ssh://git@github.com/DependencyCodeEditorLand/Tao.git
+	ignore = all
 
 [submodule "TrayIcon"]
-path = TrayIcon
-url = ssh://git@github.com/DependencyCodeEditorLand/TrayIcon.git
-ignore = all
+	path = TrayIcon
+	url = ssh://git@github.com/DependencyCodeEditorLand/TrayIcon.git
+	ignore = all
 
 [submodule "Wry"]
-path = Wry
-url = ssh://git@github.com/DependencyCodeEditorLand/Wry.git
-ignore = all
+	path = Wry
+	url = ssh://git@github.com/DependencyCodeEditorLand/Wry.git
+	ignore = all
 
 [submodule "Tauri"]
-path = Tauri
-url = ssh://git@github.com/DependencyCodeEditorLand/Tauri.git
-ignore = all
+	path = Tauri
+	url = ssh://git@github.com/DependencyCodeEditorLand/Tauri.git
+	ignore = all
