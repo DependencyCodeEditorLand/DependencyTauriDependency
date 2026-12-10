@@ -2,34 +2,34 @@
 	path = Muda
 	url = ssh://git@github.com/DependencyCodeEditorLand/Muda.git
 	ignore = all
-	branch = Current
+	branch = Integration
 
 [submodule "PluginsWorkspace"]
 	path = PluginsWorkspace
 	url = ssh://git@github.com/DependencyCodeEditorLand/PluginsWorkSpace.git
 	ignore = all
-	branch = Current
+	branch = Integration
 
 [submodule "Tao"]
 	path = Tao
 	url = ssh://git@github.com/DependencyCodeEditorLand/Tao.git
 	ignore = all
-	branch = Current
+	branch = Integration
 
 [submodule "TrayIcon"]
 	path = TrayIcon
 	url = ssh://git@github.com/DependencyCodeEditorLand/TrayIcon.git
 	ignore = all
-	branch = Current
+	branch = Integration
 
 [submodule "Wry"]
 	path = Wry
 	url = ssh://git@github.com/DependencyCodeEditorLand/Wry.git
 	ignore = all
-	branch = Current
+	branch = Integration
 
 [submodule "Tauri"]
 	path = Tauri
 	url = ssh://git@github.com/DependencyCodeEditorLand/Tauri.git
 	ignore = all
-	branch = Current
+	branch = Integration
